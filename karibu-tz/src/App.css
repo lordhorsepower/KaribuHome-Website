@@ -1008,3 +1008,109 @@ section { padding:45px 0; }
   margin-bottom: 10px;
   box-shadow: none;
 }
+/* ====== SERVICE TABS ====== */
+.service-tabs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+.service-tab {
+  padding: 10px 18px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.service-tab:hover { border-color: var(--orange); color: var(--orange); }
+.service-tab.active { background: var(--green); color: white; border-color: var(--green); }
+.category-heading { text-align: center; color: var(--green); margin-bottom: 20px; font-size: 1.3rem; }
+
+/* ====== DASHBOARD TABS ====== */
+.dashboard-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+.dash-tab {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.2s;
+}
+.dash-tab:hover { border-color: var(--orange); }
+.dash-tab.active { background: var(--orange); color: white; border-color: var(--orange); }
+.form-section-title { color: var(--green); margin-bottom: 16px; }
+
+/* ====== SERVICE PROFILES GRID ====== */
+.service-profiles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+.service-profile-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  transition: transform 0.2s;
+  position: relative;
+}
+.service-profile-card:hover { transform: translateY(-4px); }
+.service-profile-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 12px;
+  border: 3px solid var(--green);
+}
+.service-profile-placeholder {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #eaf4e4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  font-size: 2rem;
+  color: var(--green);
+}
+.service-profile-card h4 { color: var(--green); margin-bottom: 4px; }
+.service-profession { color: var(--orange); font-weight: 600; font-size: 0.85rem; margin-bottom: 6px; }
+.service-location, .service-experience { font-size: 0.8rem; color: #666; margin: 3px 0; }
+.service-rate { font-weight: 600; color: #333; margin: 8px 0; }
+.service-contact { font-size: 0.85rem; color: var(--green); }
+.service-desc { font-size: 0.8rem; color: #777; margin-top: 8px; font-style: italic; }
+
+/* Grid 4 & 5 for homepage */
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+}
+.grid-5 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
